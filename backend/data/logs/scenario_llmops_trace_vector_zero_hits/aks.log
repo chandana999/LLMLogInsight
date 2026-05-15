@@ -1,0 +1,6 @@
+2026-05-15T16:35:02.040Z ns=prod pod=rag-gateway-7d9f8c6b4-ms4qp container=app [INFO] trace_id=llmops-e2e-3d8a1e2045cd span_id=b2c3d4e5f6071829 method=POST path=/rag/v1/chat traceparent=00-6c2a4b1e9d0f4a2b8e1c3d5f7a9b0c1d-22e33f4411223344-01 apim_request_id=apim-req-cc33dd44
+2026-05-15T16:35:02.210Z ns=prod pod=rag-gateway-7d9f8c6b4-ms4qp [INFO] trace_id=llmops-e2e-3d8a1e2045cd stage=vector_search index=kb-chunks operation=hybrid_query filter="tenant_id eq 'acme'" http_status=200 hits=0 max_score=null latency_ms=64
+2026-05-15T16:35:02.225Z ns=prod pod=rag-gateway-7d9f8c6b4-ms4qp [WARN] trace_id=llmops-e2e-3d8a1e2045cd stage=rag_guardrail empty_context=true action=proceed_with_citation_policy=strict note="zero vector hits — grounding risk"
+2026-05-15T16:35:02.260Z ns=prod pod=rag-gateway-7d9f8c6b4-ms4qp [INFO] trace_id=llmops-e2e-3d8a1e2045cd stage=foundry_inference deployment=gpt-4o-mini-prod context_chunks=0
+2026-05-15T16:35:03.120Z ns=prod pod=rag-gateway-7d9f8c6b4-ms4qp [INFO] trace_id=llmops-e2e-3d8a1e2045cd stage=foundry_inference http_status=200 latency_ms=858 foundry_request_id=fr-req-bb22cc11 tokens_prompt=420 tokens_completion=312
+2026-05-15T16:35:03.125Z ns=prod pod=rag-gateway-7d9f8c6b4-ms4qp [INFO] trace_id=llmops-e2e-3d8a1e2045cd http_status=200 response_ms=1085 upstream=foundry

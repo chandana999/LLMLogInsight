@@ -1,0 +1,4 @@
+2026-05-15T16:22:01.001Z [apim][gw=apim-llm-prod-eastus2][req] trace_id=llmops-e2e-9c4e2f1087ab traceparent=00-4bf92f3577b34da6a3ce929d4e2a4736-91c7c104f53d3bf7-01 method=POST path=/v1/chat/completions api_id=llm-rag-api subscription=prod-acme client_ip=203.0.113.44 backend_url=https://aks-ingress.example.com/rag/v1/chat
+2026-05-15T16:22:01.088Z [apim][policy] trace_id=llmops-e2e-9c4e2f1087ab set_header_apim_request_id=apim-req-aa11bb22 forwarded_Authorization=Bearer***masked
+2026-05-15T16:22:01.121Z [apim][response] trace_id=llmops-e2e-9c4e2f1087ab ResponseCode=429 BackendResponseCode=429 TotalTime=8421 OperationName=chat-completions apim_request_id=apim-req-aa11bb22 backend_latency_ms=8418
+2026-05-15T16:22:01.130Z [apim][diagnostic] trace_id=llmops-e2e-9c4e2f1087ab body_snippet="{\"error\":{\"code\":\"429\",\"message\":\"Rate limit — Foundry deployment capacity\"}}" bytes_out=186

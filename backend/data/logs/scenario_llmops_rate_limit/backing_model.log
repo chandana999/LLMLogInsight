@@ -1,0 +1,8 @@
+# Operator diagnostics — backing Azure OpenAI resource linked to Foundry project (not a second app client).
+
+2026-05-15T14:01:04.009Z [ModelResource][subscription:sub-llmops] resource=openai-llmops-prod linked_to_foundry_project=proj-eastus2 note="Traffic enters via Foundry; these logs are capacity/audit for the deployment behind the project"
+2026-05-15T14:01:04.011Z [ModelResource][diagnostics] category=RequestResponse operation=ChatCompletions_Create result=429 request_id=mr-req-441b92 properties={"deployment":"gpt-4o-mini-prod","tokens":1820,"reason":"RPM limit on backing resource — surfaces to clients as Foundry 429"}
+2026-05-15T14:01:07.221Z [ModelResource][metrics] AzureOpenAIRequests dimension=429 count=42 window=5m deployment=gpt-4o-mini-prod
+2026-05-15T14:01:10.554Z [ModelResource][metrics] TokenUtilization tpm_used=118400 tpm_limit=120000 rpm_used=1195 rpm_limit=1200
+2026-05-15T14:01:14.881Z [ModelResource][audit] caller_type=foundry_gateway correlation_id=corr-llm-88421 note="no direct OpenAI endpoint call from AKS workload keys"
+2026-05-15T14:01:17.102Z [ModelResource] result=200 operation=ChatCompletions_Create latency_ms=910 tokens_total=420 note="brief recovery; queue still elevated"

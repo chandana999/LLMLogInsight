@@ -1,0 +1,2 @@
+2026-05-15T16:35:02.205Z [vector_search][AzureSearch] trace_id=llmops-e2e-3d8a1e2045cd index=kb-chunks operation=search api-version=2024-07-01 http_status=200 total_count=0 latency_ms=58 search_id=srch-3d8a-vector02 @search.count=0
+2026-05-15T16:35:02.208Z [vector_search][AzureSearch] trace_id=llmops-e2e-3d8a1e2045cd request_id=srch-3d8a-vector02 documents_returned=0 query_vector_dims=1536 facet=tenant_id:acme note="filter may be too strict or index stale"

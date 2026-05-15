@@ -1,0 +1,7 @@
+2026-05-15T14:01:02.118Z [foundry][resource:rg-llmops-prod/ai-foundry-eastus2] deployment=gpt-4o-mini-prod status=warning message="PTM utilization 118000/120000 (98.3%) — approaching quota ceiling"
+2026-05-15T14:01:05.441Z [foundry][inference] model=gpt-4o-mini region=eastus2 request_id=fr-req-9f3a2b1c latency_ms=842 outcome=success tokens_total=1840
+2026-05-15T14:01:08.903Z [foundry][quota] deployment=gpt-4o-mini-prod rpm_current=1180 rpm_limit=1200 tpm_current=118200 tpm_limit=120000 note="burst traffic from aks-namespace/llm-router"
+2026-05-15T14:01:12.077Z [foundry][policy] content_filter=none request_id=fr-req-9f3a2b1d trace=corr-llm-88421
+2026-05-15T14:01:15.332Z [foundry][inference] model=gpt-4o-mini request_id=fr-req-9f3a2b1e latency_ms=1204 outcome=throttled http=429 message="Rate limit exceeded — retry after 2s (deployment capacity)"
+2026-05-15T14:01:18.901Z [foundry][autoscale] signal=queue_depth pending_requests=48 action=none max_replicas=20 current=20
+2026-05-15T14:01:22.004Z [foundry][health] endpoint=https://*.services.ai.azure.com/models status=degraded reason="sustained 429 — deployment capacity on linked model resource (clients use Foundry endpoint only)"

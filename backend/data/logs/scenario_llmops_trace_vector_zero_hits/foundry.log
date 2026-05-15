@@ -1,0 +1,2 @@
+2026-05-15T16:35:03.115Z [foundry][inference] trace_id=llmops-e2e-3d8a1e2045cd request_id=fr-req-bb22cc11 deployment=gpt-4o-mini-prod region=eastus2 outcome=success http_status=200 latency_ms=850 tokens_total=732
+2026-05-15T16:35:03.118Z [foundry][safety] trace_id=llmops-e2e-3d8a1e2045cd request_id=fr-req-bb22cc11 content_filter=none grounding_signal=absent note="RAG context empty in request payload"

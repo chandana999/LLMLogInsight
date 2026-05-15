@@ -1,0 +1,3 @@
+2026-05-15T14:01:02.050Z [apim][gw=apim-llm-prod-eastus2][req] trace_id=corr-llm-88421 method=POST path=/v1/chat/completions api_id=llm-rag-api subscription=prod-acme backend_url=https://aks-ingress.example.com/rag/v1/chat
+2026-05-15T14:01:09.900Z [apim][response] trace_id=corr-llm-88421 ResponseCode=429 BackendResponseCode=429 TotalTime=7800 OperationName=chat-completions apim_request_id=apim-req-rl01 note="backend body from Foundry capacity"
+2026-05-15T14:01:09.905Z [apim][diagnostic] trace_id=corr-llm-88421 Retry-After=2 throttle_policy=none_backend_429

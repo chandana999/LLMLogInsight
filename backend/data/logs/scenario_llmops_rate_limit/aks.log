@@ -1,0 +1,7 @@
+2026-05-15T14:01:03.221Z ns=prod pod=llm-router-7d9c8f6b5-xk2j2 container=router [INFO] trace_id=corr-llm-88421 route=/chat/completions base_url=https://<project>.services.ai.azure.com/models deployment=gpt-4o-mini-prod client=single_foundry_endpoint_only
+2026-05-15T14:01:06.512Z ns=prod pod=llm-router-7d9c8f6b5-xk2j2 [WARN] trace_id=corr-llm-88421 httpx: HTTP 429 from Azure AI Foundry inference — Retry-After: 2 backing_off_ms=500 attempt=1/6
+2026-05-15T14:01:09.887Z ns=prod pod=llm-router-7d9c8f6b5-xk2j2 [ERROR] trace_id=corr-llm-88421 inference_client.RateLimitError: 429 — message='Deployment capacity reached for gpt-4o-mini-prod via Foundry; reduce concurrency or request quota increase for the project deployment.'
+2026-05-15T14:01:11.102Z ns=prod pod=chat-svc-5c7fb9d4-ms4qp container=app [ERROR] trace_id=corr-llm-88421 user_tenant=acme batch_job=nightly-summary failed after 3 retries: Foundry returned 429 — circuit half-open
+2026-05-15T14:01:13.445Z ns=prod pod=chat-svc-5c7fb9d4-ms4qp [WARN] thread_pool saturation=0.91 active_requests=180 max=200 — latency p95=4.2s
+2026-05-15T14:01:16.778Z ns=prod pod=chat-svc-5c7fb9d4-kp9nm [INFO] k8s event=BackOff restarting failed container=app reason=OOMKilled previous exit=137 (unrelated burst; node pool=llm-workloads)
+2026-05-15T14:01:19.003Z ns=prod pod=llm-router-7d9c8f6b5-xk2j2 [INFO] trace_id=corr-llm-88422 adaptive_concurrency lowered max_in_flight 64 -> 48 due to sustained 429 from Foundry

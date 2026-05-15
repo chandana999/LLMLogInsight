@@ -1,0 +1,1 @@
+2026-05-15T16:40:00.700Z [vector_search][AzureSearch][synthetic] trace_id=llmops-e2e-7f1b2a9063ef invocation=none reason=no_upstream_call_from_aks note="search service idle for this correlation id"

@@ -1,0 +1,2 @@
+2026-05-15T16:22:01.195Z [vector_search][AzureSearch] trace_id=llmops-e2e-9c4e2f1087ab index=kb-chunks operation=search api-version=2024-07-01 http_status=200 total_count=6 latency_ms=95 search_id=srch-9c4e-vector01
+2026-05-15T16:22:01.198Z [vector_search][AzureSearch] trace_id=llmops-e2e-9c4e2f1087ab request_id=srch-9c4e-vector01 documents_returned=6 query_vector_dims=1536

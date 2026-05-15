@@ -1,0 +1,4 @@
+2026-05-15T16:35:02.010Z [apim][gw=apim-llm-prod-eastus2][req] trace_id=llmops-e2e-3d8a1e2045cd traceparent=00-6c2a4b1e9d0f4a2b8e1c3d5f7a9b0c1d-22e33f4411223344-01 method=POST path=/v1/chat/completions api_id=llm-rag-api subscription=prod-acme client_ip=198.51.100.22 backend_url=https://aks-ingress.example.com/rag/v1/chat
+2026-05-15T16:35:02.095Z [apim][policy] trace_id=llmops-e2e-3d8a1e2045cd inject_headers=true correlation_backend=aks-rag-gateway
+2026-05-15T16:35:02.880Z [apim][response] trace_id=llmops-e2e-3d8a1e2045cd ResponseCode=200 BackendResponseCode=200 TotalTime=870 OperationName=chat-completions apim_request_id=apim-req-cc33dd44 backend_latency_ms=865
+2026-05-15T16:35:02.885Z [apim][diagnostic] trace_id=llmops-e2e-3d8a1e2045cd bytes_in=4120 bytes_out=2840 cache=miss

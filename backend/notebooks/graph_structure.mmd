@@ -1,0 +1,32 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	incident_manager(incident_manager)
+	apim_tool(apim_tool)
+	aks_tool(aks_tool)
+	dependency_tool(dependency_tool)
+	cache_tool(cache_tool)
+	aggregate(aggregate)
+	summarizer(summarizer)
+	runbook(runbook)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> incident_manager;
+	aggregate --> summarizer;
+	summarizer --> runbook;
+	runbook --> __end__;
+	aks_tool --> incident_manager;
+	cache_tool --> incident_manager;
+	dependency_tool --> incident_manager;
+	apim_tool --> incident_manager;
+	incident_manager -.-> aggregate;
+	incident_manager -.-> aks_tool;
+	incident_manager -.-> cache_tool;
+	incident_manager -.-> dependency_tool;
+	incident_manager -.-> apim_tool;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc

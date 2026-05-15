@@ -1,0 +1,3 @@
+2026-05-15T16:22:09.510Z [foundry][inference] trace_id=llmops-e2e-9c4e2f1087ab request_id=fr-req-88421a1b deployment=gpt-4o-mini-prod region=eastus2 outcome=throttled http_status=429 message="Deployment capacity / TPM exceeded"
+2026-05-15T16:22:09.515Z [foundry][quota] trace_id=llmops-e2e-9c4e2f1087ab deployment=gpt-4o-mini-prod tpm_current=119800 tpm_limit=120000 rpm_current=1190 rpm_limit=1200
+2026-05-15T16:22:11.895Z [foundry][policy] trace_id=llmops-e2e-9c4e2f1087ab request_id=fr-req-88421a1b content_filter=none note="429 is quota/capacity; same trace as APIM+AKS+vector"

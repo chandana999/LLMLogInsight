@@ -1,0 +1,4 @@
+2026-05-15T16:40:00.500Z [apim][gw=apim-llm-prod-eastus2][req] trace_id=llmops-e2e-7f1b2a9063ef traceparent=00-1a2b3c4d5e6f708192a3b4c5d6e7f809-9988776655443322-01 method=POST path=/v1/chat/completions api_id=llm-rag-api subscription=prod-acme client_ip=192.0.2.50 backend_url=https://aks-ingress-WRONG.example.com/rag/v1/chat
+2026-05-15T16:40:00.620Z [apim][backend] trace_id=llmops-e2e-7f1b2a9063ef ResponseCode=502 TotalTime=120 LastErrorReason=Backend connection failure BackendURL=https://aks-ingress-WRONG.example.com/rag/v1/chat
+2026-05-15T16:40:00.625Z [apim][response] trace_id=llmops-e2e-7f1b2a9063ef ResponseCode=502 BackendResponseCode= apim_request_id=apim-req-ee55ff66
+2026-05-15T16:40:00.630Z [apim][diagnostic] trace_id=llmops-e2e-7f1b2a9063ef trace_backend_attempt=1 error_category=DNS_OR_CONNECT note="no HTTP response from AKS ingress — Foundry and vector search not invoked"
